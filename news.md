@@ -1,4 +1,4 @@
-<!-- state:{"last_tweet_id":"2131069959795364136"} -->
+<!-- state:{"last_tweet_id":"0"} -->
 # Latest Vercel launches
 
 <!-- entries -->
