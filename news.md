@@ -1,7 +1,14 @@
-<!-- state:{"last_tweet_id":"2133257419845431649"} -->
+<!-- state:{"last_tweet_id":"2133313310997033451"} -->
 # Latest Vercel launches
 
 <!-- entries -->
+
+## 2026-12-16 — Agent Plugins 1.1 (Portable Hooks)
+**What it is:** Agent Plugins 1.1 adds portable hooks to the cross-client agent plugin format, letting authors package executable handlers (defined in a `hooks.json` file) alongside skills and MCP server configs that run across compatible agent clients.
+**Why you'd use it:** You can write a hook once (e.g., run a linter after a file edit, inject context at session start, allow/deny tool calls) and have it execute consistently across clients like ChatGPT/Codex, GitHub Copilot, Google Antigravity, Grok Build, and Kiro, using portable tool profiles that normalize each client's native editing-tool input.
+**Docs:** https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents
+**Announcement:** https://x.com/vercel/status/2133313310997033451
+
 
 ## 2026-11-12 — UI SDK
 **What it is:** A new open-source library from Vercel Labs (`vercel-labs/ui`) providing a set of behaviors for agents to build and drive the next generation of user interfaces.
