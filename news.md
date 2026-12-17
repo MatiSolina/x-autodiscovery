@@ -1,7 +1,14 @@
-<!-- state:{"last_tweet_id":"2133313310997033451"} -->
+<!-- state:{"last_tweet_id":"2133634668465418525"} -->
 # Latest Vercel launches
 
 <!-- entries -->
+
+## 2026-12-17 — Audited ZDR on AI Gateway
+**What it is:** A new tier on Vercel AI Gateway that lets you route and fail over model requests only to providers with a published, independent third-party audit of their zero data retention (ZDR) practices. Available in two modes: Standard (audited providers plus select cloud/frontier providers with ZDR offerings) and Strict (routing and failover limited to providers with a published independent audit).
+**Why you'd use it:** To guarantee that prompts and completions sent through AI Gateway are never durably stored, logged, used for training, or accessed outside of inference — with independently verified evidence rather than vendor claims, useful for regulated or privacy-sensitive workloads.
+**Docs:** https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway
+**Announcement:** https://x.com/vercel/status/2133634668465418525
+
 
 ## 2026-12-16 — Agent Plugins 1.1 (Portable Hooks)
 **What it is:** Agent Plugins 1.1 adds portable hooks to the cross-client agent plugin format, letting authors package executable handlers (defined in a `hooks.json` file) alongside skills and MCP server configs that run across compatible agent clients.
