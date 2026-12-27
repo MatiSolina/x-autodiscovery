@@ -1,7 +1,14 @@
-<!-- state:{"last_tweet_id":"0"} -->
+<!-- state:{"last_tweet_id":"2135162131888611345"} -->
 # Latest Vercel launches
 
 <!-- entries -->
+
+## 2026-12-16 — Faster build cache initialization (Linux kernel patch)
+**What it is:** A fix to a Linux kernel regression (6.15+) that made attaching a freshly downloaded build cache image to a loop device flush all dirty data to disk before mounting. Vercel patched the loop driver to flush only in direct I/O mode, shipped it in their build kernel, and upstreamed the fix to the Linux block tree (queued for 7.5, tagged for stable backport).
+**Why you'd use it:** Build cache mounts on Vercel now initialize 2.3s faster on average and 14s faster at P99 (e.g. a large Next.js docs site dropped from 8.6s to 8ms), with no action required from customers.
+**Docs:** https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization
+**Announcement:** https://x.com/vercel/status/2133257419845431649
+
 
 ## 2026-12-17 — Audited ZDR on AI Gateway
 **What it is:** A new tier on Vercel AI Gateway that lets you route and fail over model requests only to providers with a published, independent third-party audit of their zero data retention (ZDR) practices. Available in two modes: Standard (audited providers plus select cloud/frontier providers with ZDR offerings) and Strict (routing and failover limited to providers with a published independent audit).
